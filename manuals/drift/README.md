@@ -105,7 +105,9 @@ Reverb Freeze and Infinite cannot run together. Granular Freeze can run with eit
 
 ## 07 / connections and MIDI
 
-DRIFT uses the pedal's separate left and right audio paths and USB MIDI. A USB MIDI host is required for an external MIDI expression controller; there is no dedicated expression input.
+![Stereo audio connections](assets/connections.svg)
+
+DRIFT uses the pedal's separate left and right audio paths and USB MIDI. A USB MIDI host is required for an external MIDI expression controller; there is no dedicated expression input. Use the Galaxia's specified 9 V DC centre-negative supply; connect equipment with the power off. The hardware diagram is schematic rather than a measured enclosure drawing.
 
 | MIDI | Function |
 |---|---|
